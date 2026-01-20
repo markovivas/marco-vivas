@@ -64,6 +64,6 @@ Para alterar as cores principais, edite as variáveis no topo do arquivo `style.
 
 ```css
 :root {
-    --accent: #3182ce; /* Cor de destaque (Azul) */
+    --accent: #3182ce; /* Cor destaque (Azul) */
 }
 ```
